@@ -125,3 +125,5 @@ vercel
 | Etiket ve due date desteği | ✅ |
 | Sütun sıralama | ✅ |
 | Mobil responsive | ✅ |
+
+> Vercel Deployment tetiklemek için güncellendi.
